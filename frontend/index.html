@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>TripGuard AI</title>
+
+    <link rel="stylesheet" href="/frontend/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left-panel">
+
+            <h1>TripGuard AI</h1>
+
+            <input id="employee_name" placeholder="Employee Name">
+
+            <input id="employee_tier" placeholder="Employee Tier">
+
+            <input id="origin" placeholder="Origin">
+
+            <input id="destination" placeholder="Destination">
+
+            <select id="flight_status">
+
+                <option>Cancelled</option>
+                <option>Delayed</option>
+
+            </select>
+
+            <select id="meeting_priority">
+
+                <option>Critical</option>
+                <option>High</option>
+                <option>Medium</option>
+
+            </select>
+
+            <input id="budget" placeholder="Max Budget">
+
+            <input id="preferred_airline"
+                placeholder="Preferred Airline">
+
+            <input id="seat_preference"
+                placeholder="Seat Preference">
+
+            <button onclick="runAI()">
+
+                Analyze Trip
+
+            </button>
+
+        </div>
+
+
+        <div class="right-panel">
+
+            <h2>AI Analysis</h2>
+
+            <div class="card">
+
+                <h3>Severity</h3>
+
+                <p id="severity"></p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Recommendation</h3>
+
+                <p id="recommendation"></p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Policy Status</h3>
+
+                <p id="policy"></p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Full AI Response</h3>
+
+                <pre id="output"></pre>
+
+            </div>
+
+            <div class="card">
+
+    <h3>Confidence Score</h3>
+
+    <p id="confidence"></p>
+
+</div>
+
+        </div>
+
+    </div>
+
+    <script src="/frontend/script.js"></script>
+
+</body>
+</html>
